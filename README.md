@@ -59,8 +59,8 @@ processing. Fundamentals made load-bearing, not decorative.
 ### Latest
 
 <!-- activity starts -->
-- [**umaarmirzaa.github.io**](https://github.com/umaarmirzaa/umaarmirzaa.github.io) · `HTML` — Personal portfolio — Data Science & AI <sub>23d ago</sub>
-- [**chalk**](https://github.com/umaarmirzaa/chalk) · `JavaScript` — A teaching skill for Claude that fact-checks itself so it doesn't confidently teach you wrong things <sub>28d ago</sub>
+- [**umaarmirzaa.github.io**](https://github.com/umaarmirzaa/umaarmirzaa.github.io) · `HTML` — Personal portfolio — Data Science & AI <sub>24d ago</sub>
+- [**chalk**](https://github.com/umaarmirzaa/chalk) · `JavaScript` — A teaching skill for Claude that fact-checks itself so it doesn't confidently teach you wrong things <sub>29d ago</sub>
 - [**meme-mirror**](https://github.com/umaarmirzaa/meme-mirror) · `Python` — Webcam watches your hands and face; the matching meme pops up <sub>Jul 2026</sub>
 - [**python-fundamentals**](https://github.com/umaarmirzaa/python-fundamentals) · `Python` — Eight Python learning projects in one repo — operator precedence, loops, recursion, OOP class design, graph search, and image processing <sub>Jul 2026</sub>
 <!-- activity ends -->
